@@ -7,7 +7,7 @@ safety doesn't depend on the description being right.
 
 Programs get typed values that have already been checked, and never touch
 raw input. lightsift is written in C on
-[lightc](https://github.com/OzkrAC/lightc).
+[lightc](https://github.com/lightlib-cc/lightc).
 
 ## Why
 
@@ -130,11 +130,11 @@ They're how the language is tested.
 ## Building
 
 lightsift is written in C23 for Linux on x86_64 and aarch64. It's built on
-[lightc](https://github.com/OzkrAC/lightc), a freestanding C runtime with no
+[lightc](https://github.com/lightlib-cc/lightc), a freestanding C runtime with no
 libc, which comes in as a git submodule. You need GCC and ninja.
 
 ```sh
-git clone --recurse-submodules https://github.com/OzkrAC/lightsift.git
+git clone --recurse-submodules https://github.com/lightlib-cc/lightsift.git
 cd lightsift
 ./configure debug        # or release, tiny, ubsan, hosted
 ninja                    # lightc, lsc and its tests, and compile the header
